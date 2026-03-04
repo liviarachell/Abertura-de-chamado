@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fundo da página */
+body {
+    background: linear-gradient(135deg, #2d005e, #96009b);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container principal */
+main {
+    background: #ffffff;
+    width: 420px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Títulos */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+h3 {
+    margin-bottom: 15px;
+    color: #bf25fc;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 15px;
+    color: #444;
+}
+
+/* Inputs e Select */
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #c625fc;
+    box-shadow: 0 0 5px rgba(252, 37, 191, 0.4);
+}
+
+/* Botão */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    background: #ca25fc;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #cf1ad9;
+    transform: translateY(-2px);
+}
+
+/* Resultado */
+#ticket-resultado {
+    margin-top: 25px;
+    padding: 15px;
+    background: #f4f7ff;
+    border-left: 5px solid #5b0071;
+    border-radius: 6px;
+}
+
+/* Texto do resultado */
+#ticket-resultado p {
+    margin-bottom: 8px;
+    color: #333;
+}
+
+/* Destaques */
+mark {
+    background: #5b0071;
+    color: white;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
